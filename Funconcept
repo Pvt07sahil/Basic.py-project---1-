@@ -1,0 +1,19 @@
+speed(10)
+
+def draw_circle(radius):
+    penup()
+    right(90)
+    forward(radius)
+    left(90)
+    pendown()
+    circle(radius)
+    penup()
+    setposition(0,0)
+
+first_input = int(input("How should be the first circle radius : "))
+second_input = int(input("How should be the second circle radius : "))
+third_input = int(input("How should be the third circle radius : "))
+
+draw_circle(first_input)
+draw_circle(second_input)
+draw_circle(third_input)
